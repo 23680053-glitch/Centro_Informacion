@@ -1,0 +1,401 @@
+id_visita,fecha,dia_semana,hora_entrada,franja,periodo,carrera,duracion_min,libros_prestados,uso_pc_min,consultas_personal,ocupacion_pct,satisfaccion
+V0001,2026-08-24,Lunes,14:50,Pico (12-15),Normal,Mecatronica,49.0,5,23.0,4,42.0,7.0
+V0002,2026-08-25,Martes,09:49,Manana (8-12),Normal,Gestion Empresarial,18.0,2,1.0,1,27.0,
+V0003,2026-08-25,Martes,11:08,Manana (8-12),Normal,Sistemas,43.0,0,33.0,0,50.0,7.0
+V0004,2026-08-25,Martes,18:37,Tarde (15-20),Normal,Mecatronica,16.0,2,,0,16.0,7.0
+V0005,2026-08-26,Miercoles,11:00,Manana (8-12),Normal,Gestion Empresarial,66.0,0,51.0,0,53.0,
+V0006,2026-08-26,Miercoles,15:32,Tarde (15-20),Normal,Mecatronica,19.0,1,1.0,1,47.0,
+V0007,2026-08-27,Jueves,12:15,Pico (12-15),Normal,Mecatronica,19.0,3,2.0,0,69.0,6.0
+V0008,2026-08-27,Jueves,12:39,Pico (12-15),Normal,Mecatronica,20.0,1,2.0,1,72.0,6.0
+V0009,2026-08-27,Jueves,12:57,Pico (12-15),Normal,Sistemas,55.0,5,19.0,2,72.0,7.0
+V0010,2026-08-27,Jueves,13:14,Pico (12-15),Normal,Contabilidad,240.0,0,0.0,0,77.0,8.0
+V0011,2026-08-27,Jueves,13:50,Pico (12-15),Normal,Contabilidad,96.0,1,11.0,0,81.0,6.0
+V0012,2026-08-27,Jueves,14:29,Pico (12-15),Normal,Electronica,76.0,0,1.0,0,67.0,8.0
+V0013,2026-08-27,Jueves,14:50,Pico (12-15),Normal,Electronica,36.0,0,32.0,0,66.0,5.0
+V0014,2026-08-27,Jueves,16:56,Tarde (15-20),Normal,Electronica,99.0,1,4.0,0,32.0,8.0
+V0015,2026-08-28,Viernes,13:01,Pico (12-15),Normal,Industrial,56.0,5,17.0,4,70.0,
+V0016,2026-08-28,Viernes,13:28,Pico (12-15),Normal,Electronica,49.0,0,39.0,0,72.0,6.0
+V0017,2026-08-28,Viernes,14:33,Pico (12-15),Normal,Contabilidad,101.0,0,6.0,0,74.0,6.0
+V0018,2026-08-28,Viernes,15:19,Tarde (15-20),Normal,Electronica,12.0,1,4.0,1,60.0,4.0
+V0019,2026-08-31,Lunes,16:13,Tarde (15-20),Normal,Electronica,94.0,1,6.0,0,15.0,
+V0020,2026-08-31,Lunes,16:31,Tarde (15-20),Normal,Gestion Empresarial,79.0,1,,0,31.0,8.0
+V0021,2026-09-01,Martes,14:23,Pico (12-15),Normal,Electronica,18.0,2,0.0,1,73.0,6.0
+V0022,2026-09-02,Miercoles,09:43,Manana (8-12),Normal,Mecatronica,71.0,0,58.0,1,39.0,8.0
+V0023,2026-09-02,Miercoles,10:09,Manana (8-12),Normal,Civil,31.0,2,0.0,0,27.0,9.0
+V0024,2026-09-02,Miercoles,14:42,Pico (12-15),Normal,Electronica,50.0,5,16.0,3,68.0,8.0
+V0025,2026-09-02,Miercoles,18:12,Tarde (15-20),Normal,Contabilidad,125.0,0,6.0,0,20.0,
+V0026,2026-09-03,Jueves,10:51,Manana (8-12),Normal,Gestion Empresarial,55.0,4,25.0,2,48.0,9.0
+V0027,2026-09-03,Jueves,11:05,Manana (8-12),Normal,Mecatronica,480.0,1,1.0,0,45.0,6.0
+V0028,2026-09-03,Jueves,11:21,Manana (8-12),Normal,Electronica,93.0,1,10.0,0,51.0,8.0
+V0029,2026-09-03,Jueves,14:00,Pico (12-15),Normal,Sistemas,72.0,1,7.0,0,75.0,7.0
+V0030,2026-09-03,Jueves,15:24,Tarde (15-20),Normal,Sistemas,40.0,0,29.0,1,48.0,7.0
+V0031,2026-09-03,Jueves,15:44,Tarde (15-20),Normal,Industrial,16.0,3,4.0,0,52.0,7.0
+V0032,2026-09-04,Viernes,12:30,Pico (12-15),Normal,Sistemas,66.0,0,45.0,1,70.0,
+V0033,2026-09-04,Viernes,12:39,Pico (12-15),Normal,Gestion Empresarial,17.0,1,1.0,0,65.0,7.0
+V0034,2026-09-04,Viernes,12:39,Pico (12-15),Normal,Sistemas,24.0,1,3.0,0,61.0,6.0
+V0035,2026-09-04,Viernes,12:42,Pico (12-15),Normal,Industrial,109.0,1,11.0,0,52.0,8.0
+V0036,2026-09-04,Viernes,13:24,Pico (12-15),Normal,Mecatronica,15.0,1,3.0,1,77.0,6.0
+V0037,2026-09-04,Viernes,14:40,Pico (12-15),Normal,Contabilidad,62.0,3,12.0,3,70.0,5.0
+V0038,2026-09-07,Lunes,09:02,Manana (8-12),Normal,Gestion Empresarial,13.0,3,4.0,0,20.0,7.0
+V0039,2026-09-07,Lunes,12:57,Pico (12-15),Normal,Contabilidad,91.0,1,7.0,0,49.0,7.0
+V0040,2026-09-07,Lunes,14:52,Pico (12-15),Normal,Gestion Empresarial,42.0,5,27.0,3,53.0,9.0
+V0041,2026-09-07,Lunes,15:44,Tarde (15-20),Normal,Mecatronica,85.0,0,76.0,1,29.0,
+V0042,2026-09-08,Martes,09:59,Manana (8-12),Normal,Contabilidad,17.0,2,4.0,1,35.0,7.0
+V0043,2026-09-08,Martes,10:26,Manana (8-12),Normal,Gestion Empresarial,83.0,4,11.0,2,36.0,
+V0044,2026-09-08,Martes,10:43,Manana (8-12),Normal,Industrial,51.0,3,14.0,2,49.0,6.0
+V0045,2026-09-08,Martes,10:51,Manana (8-12),Normal,Gestion Empresarial,87.0,0,11.0,0,40.0,8.0
+V0046,2026-09-08,Martes,13:05,Pico (12-15),Normal,Sistemas,94.0,1,1.0,0,66.0,6.0
+V0047,2026-09-08,Martes,15:29,Tarde (15-20),Normal,Mecatronica,98.0,0,68.0,0,58.0,7.0
+V0048,2026-09-08,Martes,16:46,Tarde (15-20),Normal,Civil,87.0,0,10.0,0,38.0,9.0
+V0049,2026-09-09,Miercoles,10:24,Manana (8-12),Normal,Sistemas,71.0,0,55.0,1,37.0,7.0
+V0050,2026-09-09,Miercoles,10:25,Manana (8-12),Normal,Civil,61.0,0,41.0,1,35.0,
+V0051,2026-09-09,Miercoles,11:37,Manana (8-12),Normal,Sistemas,67.0,0,50.0,1,73.0,5.0
+V0052,2026-09-09,Miercoles,12:25,Pico (12-15),Normal,Mecatronica,55.0,0,39.0,1,66.0,6.0
+V0053,2026-09-09,Miercoles,14:17,Pico (12-15),Normal,Sistemas,240.0,0,11.0,0,78.0,5.0
+V0054,2026-09-09,Miercoles,14:22,Pico (12-15),Normal,Mecatronica,63.0,0,42.0,0,86.0,8.0
+V0055,2026-09-09,Miercoles,15:17,Tarde (15-20),Normal,Gestion Empresarial,71.0,2,22.0,3,58.0,7.0
+V0056,2026-09-10,Jueves,10:47,Manana (8-12),Normal,Sistemas,25.0,3,1.0,0,32.0,
+V0057,2026-09-10,Jueves,11:02,Manana (8-12),Normal,Sistemas,112.0,0,7.0,0,46.0,7.0
+V0058,2026-09-10,Jueves,12:34,Pico (12-15),Normal,Industrial,114.0,0,5.0,0,77.0,5.0
+V0059,2026-09-10,Jueves,13:50,Pico (12-15),Normal,Gestion Empresarial,600.0,0,51.0,0,69.0,5.0
+V0060,2026-09-10,Jueves,14:20,Pico (12-15),Normal,Electronica,62.0,3,,3,74.0,5.0
+V0061,2026-09-11,Viernes,13:28,Pico (12-15),Normal,Electronica,103.0,0,6.0,0,84.0,5.0
+V0062,2026-09-11,Viernes,13:46,Pico (12-15),Normal,Sistemas,22.0,3,1.0,0,69.0,5.0
+V0063,2026-09-11,Viernes,14:34,Pico (12-15),Normal,Gestion Empresarial,300.0,1,3.0,0,59.0,8.0
+V0064,2026-09-15,Martes,11:54,Manana (8-12),Normal,Mecatronica,73.0,0,6.0,0,57.0,6.0
+V0065,2026-09-15,Martes,13:33,Pico (12-15),Normal,Civil,46.0,0,32.0,0,90.0,5.0
+V0066,2026-09-15,Martes,13:38,Pico (12-15),Normal,Gestion Empresarial,48.0,4,15.0,3,79.0,
+V0067,2026-09-15,Martes,14:09,Pico (12-15),Normal,Industrial,11.0,3,1.0,1,68.0,7.0
+V0068,2026-09-15,Martes,15:05,Tarde (15-20),Normal,Sistemas,87.0,0,60.0,1,61.0,7.0
+V0069,2026-09-16,Miercoles,13:32,Pico (12-15),Normal,Industrial,75.0,0,62.0,1,90.0,
+V0070,2026-09-16,Miercoles,13:38,Pico (12-15),Normal,Electronica,81.0,0,7.0,0,78.0,8.0
+V0071,2026-09-16,Miercoles,16:41,Tarde (15-20),Normal,Civil,83.0,0,54.0,1,37.0,8.0
+V0072,2026-09-17,Jueves,10:17,Manana (8-12),Normal,Electronica,83.0,1,5.0,0,40.0,7.0
+V0073,2026-09-17,Jueves,16:52,Tarde (15-20),Normal,Electronica,117.0,0,,0,40.0,
+V0074,2026-09-17,Jueves,18:12,Tarde (15-20),Normal,Contabilidad,25.0,2,4.0,1,30.0,8.0
+V0075,2026-09-17,Jueves,19:28,Tarde (15-20),Normal,Sistemas,66.0,4,16.0,3,24.0,8.0
+V0076,2026-09-18,Viernes,12:52,Pico (12-15),Normal,Sistemas,49.0,2,,2,71.0,6.0
+V0077,2026-09-18,Viernes,12:55,Pico (12-15),Normal,Electronica,92.0,1,3.0,0,66.0,7.0
+V0078,2026-09-18,Viernes,15:17,Tarde (15-20),Normal,Civil,47.0,4,24.0,2,38.0,9.0
+V0079,2026-09-18,Viernes,15:58,Tarde (15-20),Normal,Sistemas,14.0,1,2.0,0,56.0,8.0
+V0080,2026-09-21,Lunes,10:51,Manana (8-12),Normal,Sistemas,86.0,0,6.0,0,14.0,8.0
+V0081,2026-09-21,Lunes,11:27,Manana (8-12),Normal,Electronica,61.0,0,44.0,1,35.0,8.0
+V0082,2026-09-21,Lunes,14:55,Pico (12-15),Normal,Electronica,101.0,1,4.0,0,47.0,8.0
+V0083,2026-09-22,Martes,08:24,Manana (8-12),Normal,Industrial,25.0,3,1.0,1,14.0,
+V0084,2026-09-22,Martes,14:05,Pico (12-15),Normal,Civil,55.0,5,24.0,2,67.0,6.0
+V0085,2026-09-22,Martes,14:11,Pico (12-15),Normal,Sistemas,68.0,0,54.0,1,85.0,5.0
+V0086,2026-09-22,Martes,14:27,Pico (12-15),Normal,Electronica,43.0,0,37.0,1,72.0,6.0
+V0087,2026-09-22,Martes,14:33,Pico (12-15),Normal,Sistemas,10.0,2,3.0,1,80.0,4.0
+V0088,2026-09-22,Martes,16:13,Tarde (15-20),Normal,Sistemas,54.0,0,37.0,1,35.0,8.0
+V0089,2026-09-22,Martes,16:44,Tarde (15-20),Normal,Gestion Empresarial,88.0,1,1.0,0,40.0,8.0
+V0090,2026-09-22,Martes,19:34,Tarde (15-20),Normal,Gestion Empresarial,10.0,2,2.0,0,26.0,8.0
+V0091,2026-09-23,Miercoles,08:47,Manana (8-12),Normal,Sistemas,61.0,3,25.0,3,36.0,7.0
+V0092,2026-09-23,Miercoles,11:39,Manana (8-12),Normal,Industrial,23.0,3,0.0,0,56.0,7.0
+V0093,2026-09-23,Miercoles,11:53,Manana (8-12),Normal,Civil,44.0,0,9.0,0,58.0,8.0
+V0094,2026-09-23,Miercoles,12:00,Pico (12-15),Normal,Civil,71.0,0,60.0,1,69.0,6.0
+V0095,2026-09-23,Miercoles,12:23,Pico (12-15),Normal,Contabilidad,78.0,0,,0,58.0,9.0
+V0096,2026-09-23,Miercoles,12:24,Pico (12-15),Normal,Sistemas,17.0,1,3.0,0,54.0,7.0
+V0097,2026-09-23,Miercoles,15:14,Tarde (15-20),Normal,Sistemas,12.0,3,,0,64.0,7.0
+V0098,2026-09-24,Jueves,09:48,Manana (8-12),Normal,Sistemas,95.0,0,65.0,1,32.0,
+V0099,2026-09-24,Jueves,13:03,Pico (12-15),Normal,Contabilidad,87.0,3,18.0,2,80.0,6.0
+V0100,2026-09-24,Jueves,16:58,Tarde (15-20),Normal,Electronica,44.0,0,35.0,0,28.0,8.0
+V0101,2026-09-24,Jueves,17:07,Tarde (15-20),Normal,Contabilidad,89.0,0,9.0,0,42.0,7.0
+V0102,2026-09-25,Viernes,12:27,Pico (12-15),Normal,Mecatronica,19.0,3,3.0,1,69.0,6.0
+V0103,2026-09-25,Viernes,12:55,Pico (12-15),Normal,Sistemas,71.0,1,4.0,0,64.0,
+V0104,2026-09-25,Viernes,14:03,Pico (12-15),Normal,Sistemas,28.0,1,3.0,0,74.0,6.0
+V0105,2026-09-25,Viernes,15:45,Tarde (15-20),Normal,Contabilidad,78.0,1,12.0,0,53.0,9.0
+V0106,2026-09-28,Lunes,10:08,Manana (8-12),Normal,Sistemas,48.0,4,11.0,3,24.0,7.0
+V0107,2026-09-28,Lunes,11:57,Manana (8-12),Normal,Industrial,54.0,2,16.0,2,43.0,6.0
+V0108,2026-09-28,Lunes,17:17,Tarde (15-20),Normal,Sistemas,10.0,3,1.0,0,11.0,8.0
+V0109,2026-09-28,Lunes,19:06,Tarde (15-20),Normal,Mecatronica,85.0,0,10.0,0,15.0,9.0
+V0110,2026-09-29,Martes,14:01,Pico (12-15),Normal,Electronica,48.0,1,,0,79.0,6.0
+V0111,2026-09-29,Martes,15:55,Tarde (15-20),Normal,Mecatronica,74.0,0,60.0,1,48.0,7.0
+V0112,2026-09-29,Martes,16:09,Tarde (15-20),Normal,Gestion Empresarial,65.0,0,52.0,0,46.0,
+V0113,2026-09-29,Martes,17:53,Tarde (15-20),Normal,Electronica,65.0,0,54.0,1,28.0,7.0
+V0114,2026-09-29,Martes,18:44,Tarde (15-20),Normal,Gestion Empresarial,56.0,0,44.0,1,20.0,10.0
+V0115,2026-09-29,Martes,18:59,Tarde (15-20),Normal,Sistemas,26.0,2,1.0,1,25.0,
+V0116,2026-09-30,Miercoles,10:13,Manana (8-12),Normal,Gestion Empresarial,121.0,1,6.0,0,40.0,6.0
+V0117,2026-09-30,Miercoles,12:56,Pico (12-15),Normal,Mecatronica,27.0,1,3.0,0,73.0,6.0
+V0118,2026-09-30,Miercoles,15:19,Tarde (15-20),Normal,Contabilidad,10.0,1,2.0,1,46.0,7.0
+V0119,2026-09-30,Miercoles,16:18,Tarde (15-20),Normal,Contabilidad,74.0,0,53.0,0,39.0,7.0
+V0120,2026-09-30,Miercoles,17:00,Tarde (15-20),Normal,Civil,117.0,0,9.0,0,36.0,7.0
+V0121,2026-09-30,Miercoles,19:55,Tarde (15-20),Normal,Sistemas,74.0,1,4.0,0,37.0,
+V0122,2026-10-01,Jueves,09:40,Manana (8-12),Normal,Industrial,56.0,0,48.0,1,31.0,8.0
+V0123,2026-10-01,Jueves,10:55,Manana (8-12),Normal,Sistemas,67.0,1,6.0,0,36.0,10.0
+V0124,2026-10-01,Jueves,13:32,Pico (12-15),Normal,Mecatronica,94.0,3,21.0,4,68.0,
+V0125,2026-10-02,Viernes,11:05,Manana (8-12),Normal,Mecatronica,78.0,2,11.0,3,46.0,7.0
+V0126,2026-10-02,Viernes,12:40,Pico (12-15),Normal,Sistemas,115.0,0,1.0,0,74.0,
+V0127,2026-10-02,Viernes,12:48,Pico (12-15),Normal,Contabilidad,600.0,0,6.0,0,66.0,
+V0128,2026-10-02,Viernes,13:15,Pico (12-15),Normal,Civil,26.0,1,0.0,1,77.0,4.0
+V0129,2026-10-02,Viernes,13:21,Pico (12-15),Normal,Mecatronica,66.0,0,10.0,0,74.0,7.0
+V0130,2026-10-02,Viernes,16:12,Tarde (15-20),Normal,Contabilidad,24.0,1,2.0,1,45.0,7.0
+V0131,2026-10-02,Viernes,16:45,Tarde (15-20),Normal,Sistemas,102.0,0,3.0,0,38.0,7.0
+V0132,2026-10-02,Viernes,17:32,Tarde (15-20),Normal,Gestion Empresarial,90.0,0,5.0,0,26.0,8.0
+V0133,2026-10-05,Lunes,11:55,Manana (8-12),Examenes,Civil,99.0,1,5.0,0,62.0,6.0
+V0134,2026-10-05,Lunes,12:30,Pico (12-15),Examenes,Industrial,59.0,0,48.0,1,71.0,9.0
+V0135,2026-10-05,Lunes,13:38,Pico (12-15),Examenes,Sistemas,39.0,2,2.0,0,81.0,6.0
+V0136,2026-10-05,Lunes,13:44,Pico (12-15),Examenes,Industrial,117.0,1,9.0,0,81.0,7.0
+V0137,2026-10-05,Lunes,16:18,Tarde (15-20),Examenes,Sistemas,102.0,1,6.0,0,38.0,8.0
+V0138,2026-10-05,Lunes,16:25,Tarde (15-20),Examenes,Contabilidad,58.0,0,,0,32.0,7.0
+V0139,2026-10-05,Lunes,18:05,Tarde (15-20),Examenes,Contabilidad,82.0,5,26.0,4,14.0,
+V0140,2026-10-06,Martes,09:02,Manana (8-12),Examenes,Electronica,98.0,0,7.0,0,48.0,8.0
+V0141,2026-10-06,Martes,10:20,Manana (8-12),Examenes,Mecatronica,57.0,3,20.0,3,53.0,6.0
+V0142,2026-10-06,Martes,12:43,Pico (12-15),Examenes,Gestion Empresarial,88.0,0,56.0,0,100.0,4.0
+V0143,2026-10-06,Martes,13:37,Pico (12-15),Examenes,Electronica,59.0,2,13.0,2,100.0,
+V0144,2026-10-06,Martes,13:41,Pico (12-15),Examenes,Sistemas,85.0,3,17.0,3,100.0,5.0
+V0145,2026-10-06,Martes,14:08,Pico (12-15),Examenes,Contabilidad,83.0,0,7.0,0,100.0,6.0
+V0146,2026-10-06,Martes,14:18,Pico (12-15),Examenes,Civil,25.0,2,1.0,0,100.0,5.0
+V0147,2026-10-06,Martes,15:36,Tarde (15-20),Examenes,Industrial,93.0,1,9.0,0,72.0,5.0
+V0148,2026-10-06,Martes,18:39,Tarde (15-20),Examenes,Civil,65.0,4,13.0,2,33.0,8.0
+V0149,2026-10-07,Miercoles,08:27,Manana (8-12),Examenes,Contabilidad,79.0,1,1.0,0,35.0,
+V0150,2026-10-07,Miercoles,12:48,Pico (12-15),Examenes,Mecatronica,59.0,0,,0,100.0,5.0
+V0151,2026-10-07,Miercoles,14:41,Pico (12-15),Examenes,Sistemas,130.0,0,8.0,0,99.0,4.0
+V0152,2026-10-07,Miercoles,15:37,Tarde (15-20),Examenes,Gestion Empresarial,81.0,1,12.0,0,74.0,7.0
+V0153,2026-10-07,Miercoles,16:33,Tarde (15-20),Examenes,Sistemas,76.0,0,,1,48.0,7.0
+V0154,2026-10-08,Jueves,10:04,Manana (8-12),Examenes,Contabilidad,87.0,1,12.0,0,56.0,6.0
+V0155,2026-10-08,Jueves,12:07,Pico (12-15),Examenes,Gestion Empresarial,135.0,1,,0,93.0,5.0
+V0156,2026-10-08,Jueves,13:14,Pico (12-15),Examenes,Contabilidad,23.0,1,4.0,0,100.0,4.0
+V0157,2026-10-08,Jueves,14:36,Pico (12-15),Examenes,Electronica,115.0,0,1.0,0,100.0,3.0
+V0158,2026-10-08,Jueves,15:46,Tarde (15-20),Examenes,Civil,111.0,0,2.0,0,67.0,
+V0159,2026-10-08,Jueves,15:55,Tarde (15-20),Examenes,Gestion Empresarial,110.0,0,6.0,0,71.0,6.0
+V0160,2026-10-09,Viernes,11:02,Manana (8-12),Examenes,Contabilidad,80.0,0,7.0,0,59.0,6.0
+V0161,2026-10-09,Viernes,11:24,Manana (8-12),Examenes,Mecatronica,49.0,0,4.0,0,70.0,7.0
+V0162,2026-10-09,Viernes,14:36,Pico (12-15),Examenes,Sistemas,103.0,0,8.0,0,99.0,5.0
+V0163,2026-10-09,Viernes,15:42,Tarde (15-20),Examenes,Contabilidad,121.0,0,5.0,0,70.0,6.0
+V0164,2026-10-09,Viernes,17:54,Tarde (15-20),Examenes,Mecatronica,28.0,3,4.0,1,35.0,7.0
+V0165,2026-10-12,Lunes,12:39,Pico (12-15),Examenes,Sistemas,86.0,0,7.0,0,76.0,7.0
+V0166,2026-10-12,Lunes,13:07,Pico (12-15),Examenes,Sistemas,120.0,1,7.0,0,80.0,5.0
+V0167,2026-10-12,Lunes,13:52,Pico (12-15),Examenes,Electronica,95.0,0,,0,72.0,
+V0168,2026-10-13,Martes,10:35,Manana (8-12),Examenes,Electronica,26.0,2,4.0,1,53.0,8.0
+V0169,2026-10-13,Martes,11:25,Manana (8-12),Examenes,Sistemas,59.0,0,45.0,1,80.0,5.0
+V0170,2026-10-13,Martes,11:59,Manana (8-12),Examenes,Electronica,54.0,0,32.0,1,100.0,5.0
+V0171,2026-10-13,Martes,12:05,Pico (12-15),Examenes,Electronica,84.0,1,8.0,0,99.0,6.0
+V0172,2026-10-13,Martes,12:43,Pico (12-15),Examenes,Gestion Empresarial,110.0,1,7.0,0,100.0,3.0
+V0173,2026-10-13,Martes,12:44,Pico (12-15),Examenes,Gestion Empresarial,62.0,0,45.0,1,100.0,5.0
+V0174,2026-10-13,Martes,14:40,Pico (12-15),Examenes,Electronica,109.0,0,2.0,0,89.0,
+V0175,2026-10-13,Martes,15:19,Tarde (15-20),Examenes,Electronica,11.0,2,3.0,0,91.0,6.0
+V0176,2026-10-13,Martes,16:50,Tarde (15-20),Examenes,Industrial,88.0,1,,0,55.0,8.0
+V0177,2026-10-13,Martes,19:17,Tarde (15-20),Examenes,Civil,17.0,1,2.0,0,47.0,
+V0178,2026-10-14,Miercoles,08:50,Manana (8-12),Examenes,Electronica,87.0,0,7.0,0,41.0,
+V0179,2026-10-14,Miercoles,11:57,Manana (8-12),Examenes,Civil,67.0,0,45.0,1,98.0,4.0
+V0180,2026-10-14,Miercoles,12:26,Pico (12-15),Examenes,Sistemas,111.0,0,1.0,0,100.0,
+V0181,2026-10-14,Miercoles,13:15,Pico (12-15),Examenes,Gestion Empresarial,128.0,1,,0,100.0,6.0
+V0182,2026-10-14,Miercoles,13:53,Pico (12-15),Examenes,Industrial,47.0,3,28.0,3,100.0,5.0
+V0183,2026-10-14,Miercoles,14:05,Pico (12-15),Examenes,Mecatronica,113.0,0,9.0,0,100.0,4.0
+V0184,2026-10-14,Miercoles,15:35,Tarde (15-20),Examenes,Gestion Empresarial,55.0,2,21.0,3,73.0,6.0
+V0185,2026-10-14,Miercoles,15:41,Tarde (15-20),Examenes,Mecatronica,78.0,0,10.0,0,84.0,5.0
+V0186,2026-10-14,Miercoles,15:50,Tarde (15-20),Examenes,Sistemas,135.0,1,10.0,0,67.0,
+V0187,2026-10-14,Miercoles,16:35,Tarde (15-20),Examenes,Sistemas,19.0,1,2.0,1,61.0,8.0
+V0188,2026-10-14,Miercoles,16:39,Tarde (15-20),Examenes,Gestion Empresarial,29.0,0,20.0,1,60.0,8.0
+V0189,2026-10-14,Miercoles,17:15,Tarde (15-20),Examenes,Civil,106.0,1,7.0,0,41.0,7.0
+V0190,2026-10-14,Miercoles,18:30,Tarde (15-20),Examenes,Electronica,91.0,0,5.0,0,37.0,8.0
+V0191,2026-10-14,Miercoles,19:41,Tarde (15-20),Examenes,Gestion Empresarial,16.0,2,1.0,1,43.0,7.0
+V0192,2026-10-15,Jueves,09:07,Manana (8-12),Examenes,Electronica,53.0,0,38.0,0,43.0,9.0
+V0193,2026-10-15,Jueves,10:09,Manana (8-12),Examenes,Electronica,81.0,4,18.0,3,49.0,5.0
+V0194,2026-10-15,Jueves,10:54,Manana (8-12),Examenes,Industrial,46.0,0,,1,61.0,6.0
+V0195,2026-10-15,Jueves,12:02,Pico (12-15),Examenes,Electronica,86.0,0,,1,95.0,5.0
+V0196,2026-10-15,Jueves,13:08,Pico (12-15),Examenes,Mecatronica,24.0,1,1.0,0,100.0,4.0
+V0197,2026-10-15,Jueves,13:13,Pico (12-15),Examenes,Civil,95.0,1,6.0,0,100.0,5.0
+V0198,2026-10-15,Jueves,13:43,Pico (12-15),Examenes,Industrial,73.0,0,56.0,0,100.0,
+V0199,2026-10-15,Jueves,16:27,Tarde (15-20),Examenes,Electronica,50.0,0,8.0,0,50.0,6.0
+V0200,2026-10-15,Jueves,17:16,Tarde (15-20),Examenes,Industrial,27.0,2,3.0,0,42.0,7.0
+V0201,2026-10-15,Jueves,19:37,Tarde (15-20),Examenes,Industrial,89.0,5,28.0,2,37.0,7.0
+V0202,2026-10-16,Viernes,08:16,Manana (8-12),Examenes,Electronica,87.0,5,18.0,3,34.0,10.0
+V0203,2026-10-16,Viernes,10:12,Manana (8-12),Examenes,Mecatronica,112.0,1,7.0,0,47.0,7.0
+V0204,2026-10-16,Viernes,10:30,Manana (8-12),Examenes,Industrial,102.0,1,8.0,0,62.0,7.0
+V0205,2026-10-16,Viernes,11:32,Manana (8-12),Examenes,Sistemas,98.0,0,11.0,0,73.0,6.0
+V0206,2026-10-16,Viernes,11:50,Manana (8-12),Examenes,Mecatronica,61.0,0,50.0,1,82.0,6.0
+V0207,2026-10-16,Viernes,12:35,Pico (12-15),Examenes,Mecatronica,89.0,3,24.0,4,94.0,5.0
+V0208,2026-10-16,Viernes,13:08,Pico (12-15),Examenes,Electronica,117.0,0,12.0,0,100.0,5.0
+V0209,2026-10-16,Viernes,13:52,Pico (12-15),Examenes,Mecatronica,73.0,0,2.0,0,100.0,6.0
+V0210,2026-10-16,Viernes,14:57,Pico (12-15),Examenes,Sistemas,11.0,1,3.0,1,87.0,5.0
+V0211,2026-10-19,Lunes,15:58,Tarde (15-20),Normal,Sistemas,28.0,3,2.0,1,39.0,8.0
+V0212,2026-10-20,Martes,12:28,Pico (12-15),Normal,Civil,41.0,0,28.0,1,72.0,
+V0213,2026-10-20,Martes,12:50,Pico (12-15),Normal,Gestion Empresarial,42.0,0,,0,78.0,5.0
+V0214,2026-10-20,Martes,13:23,Pico (12-15),Normal,Contabilidad,86.0,1,,0,68.0,5.0
+V0215,2026-10-20,Martes,16:40,Tarde (15-20),Normal,Industrial,76.0,0,9.0,0,29.0,9.0
+V0216,2026-10-21,Miercoles,11:07,Manana (8-12),Normal,Contabilidad,18.0,1,2.0,0,38.0,8.0
+V0217,2026-10-21,Miercoles,13:01,Pico (12-15),Normal,Electronica,67.0,0,42.0,0,77.0,7.0
+V0218,2026-10-21,Miercoles,13:07,Pico (12-15),Normal,Mecatronica,83.0,1,5.0,0,80.0,5.0
+V0219,2026-10-21,Miercoles,15:38,Tarde (15-20),Normal,Gestion Empresarial,125.0,1,8.0,0,52.0,7.0
+V0220,2026-10-22,Jueves,11:01,Manana (8-12),Normal,Sistemas,25.0,2,3.0,1,35.0,8.0
+V0221,2026-10-22,Jueves,12:30,Pico (12-15),Normal,Sistemas,51.0,0,35.0,1,69.0,7.0
+V0222,2026-10-22,Jueves,15:11,Tarde (15-20),Normal,Electronica,76.0,0,52.0,0,65.0,7.0
+V0223,2026-10-22,Jueves,17:54,Tarde (15-20),Normal,Contabilidad,22.0,1,3.0,0,20.0,9.0
+V0224,2026-10-23,Viernes,08:17,Manana (8-12),Normal,Industrial,63.0,0,52.0,1,20.0,7.0
+V0225,2026-10-23,Viernes,08:35,Manana (8-12),Normal,Industrial,19.0,3,4.0,0,30.0,9.0
+V0226,2026-10-23,Viernes,13:02,Pico (12-15),Normal,Industrial,56.0,0,41.0,0,76.0,7.0
+V0227,2026-10-23,Viernes,14:19,Pico (12-15),Normal,Civil,71.0,0,46.0,1,75.0,7.0
+V0228,2026-10-23,Viernes,15:20,Tarde (15-20),Normal,Sistemas,107.0,0,5.0,0,59.0,7.0
+V0229,2026-10-23,Viernes,18:14,Tarde (15-20),Normal,Sistemas,107.0,0,0.0,0,25.0,8.0
+V0230,2026-10-26,Lunes,09:38,Manana (8-12),Normal,Gestion Empresarial,70.0,0,48.0,0,20.0,9.0
+V0231,2026-10-26,Lunes,11:06,Manana (8-12),Normal,Sistemas,60.0,5,11.0,3,25.0,
+V0232,2026-10-26,Lunes,12:55,Pico (12-15),Normal,Industrial,21.0,1,3.0,0,55.0,8.0
+V0233,2026-10-26,Lunes,16:09,Tarde (15-20),Normal,Electronica,420.0,0,70.0,0,24.0,7.0
+V0234,2026-10-26,Lunes,18:13,Tarde (15-20),Normal,Industrial,59.0,0,,0,17.0,9.0
+V0235,2026-10-27,Martes,08:53,Manana (8-12),Normal,Electronica,49.0,0,40.0,1,19.0,10.0
+V0236,2026-10-27,Martes,09:46,Manana (8-12),Normal,Mecatronica,87.0,0,,0,38.0,
+V0237,2026-10-27,Martes,13:24,Pico (12-15),Normal,Industrial,68.0,0,51.0,1,78.0,6.0
+V0238,2026-10-27,Martes,14:08,Pico (12-15),Normal,Contabilidad,59.0,0,51.0,0,67.0,7.0
+V0239,2026-10-28,Miercoles,09:28,Manana (8-12),Normal,Mecatronica,115.0,1,11.0,0,23.0,9.0
+V0240,2026-10-28,Miercoles,11:44,Manana (8-12),Normal,Industrial,46.0,1,12.0,0,59.0,
+V0241,2026-10-28,Miercoles,11:48,Manana (8-12),Normal,Mecatronica,22.0,3,3.0,0,61.0,7.0
+V0242,2026-10-29,Jueves,10:18,Manana (8-12),Normal,Sistemas,69.0,3,11.0,4,39.0,8.0
+V0243,2026-10-29,Jueves,10:44,Manana (8-12),Normal,Mecatronica,25.0,1,2.0,0,54.0,5.0
+V0244,2026-10-29,Jueves,11:45,Manana (8-12),Normal,Sistemas,64.0,0,54.0,0,59.0,
+V0245,2026-10-29,Jueves,13:43,Pico (12-15),Normal,Contabilidad,24.0,2,2.0,1,75.0,5.0
+V0246,2026-10-29,Jueves,14:43,Pico (12-15),Normal,Industrial,34.0,0,29.0,0,75.0,9.0
+V0247,2026-10-29,Jueves,16:45,Tarde (15-20),Normal,Mecatronica,66.0,3,10.0,4,43.0,7.0
+V0248,2026-10-30,Viernes,10:51,Manana (8-12),Normal,Mecatronica,122.0,0,2.0,0,29.0,9.0
+V0249,2026-10-30,Viernes,11:38,Manana (8-12),Normal,Contabilidad,73.0,0,52.0,0,59.0,8.0
+V0250,2026-10-30,Viernes,12:38,Pico (12-15),Normal,Gestion Empresarial,115.0,0,8.0,0,67.0,7.0
+V0251,2026-10-30,Viernes,13:05,Pico (12-15),Normal,Electronica,104.0,1,1.0,0,81.0,4.0
+V0252,2026-10-30,Viernes,14:02,Pico (12-15),Normal,Gestion Empresarial,25.0,2,1.0,0,68.0,
+V0253,2026-10-30,Viernes,14:40,Pico (12-15),Normal,Industrial,122.0,0,5.0,0,57.0,7.0
+V0254,2026-10-30,Viernes,16:21,Tarde (15-20),Normal,Civil,61.0,0,39.0,0,40.0,8.0
+V0255,2026-11-02,Lunes,11:16,Manana (8-12),Normal,Industrial,60.0,1,6.0,0,36.0,7.0
+V0256,2026-11-02,Lunes,13:13,Pico (12-15),Normal,Sistemas,54.0,0,46.0,1,53.0,7.0
+V0257,2026-11-02,Lunes,14:12,Pico (12-15),Normal,Sistemas,74.0,0,8.0,0,38.0,8.0
+V0258,2026-11-02,Lunes,14:17,Pico (12-15),Normal,Mecatronica,81.0,0,0.0,0,48.0,6.0
+V0259,2026-11-02,Lunes,17:27,Tarde (15-20),Normal,Sistemas,81.0,1,3.0,0,27.0,8.0
+V0260,2026-11-03,Martes,12:09,Pico (12-15),Normal,Gestion Empresarial,20.0,3,1.0,0,59.0,8.0
+V0261,2026-11-03,Martes,12:53,Pico (12-15),Normal,Industrial,59.0,3,15.0,3,74.0,6.0
+V0262,2026-11-03,Martes,13:53,Pico (12-15),Normal,Gestion Empresarial,67.0,3,12.0,4,81.0,5.0
+V0263,2026-11-03,Martes,14:46,Pico (12-15),Normal,Sistemas,18.0,2,4.0,0,71.0,6.0
+V0264,2026-11-03,Martes,14:49,Pico (12-15),Normal,Industrial,39.0,0,34.0,1,63.0,8.0
+V0265,2026-11-03,Martes,14:54,Pico (12-15),Normal,Sistemas,21.0,2,4.0,1,61.0,
+V0266,2026-11-04,Miercoles,10:04,Manana (8-12),Normal,Contabilidad,53.0,4,24.0,3,28.0,9.0
+V0267,2026-11-04,Miercoles,12:15,Pico (12-15),Normal,Electronica,19.0,2,0.0,1,66.0,7.0
+V0268,2026-11-04,Miercoles,13:41,Pico (12-15),Normal,Contabilidad,97.0,0,9.0,0,68.0,
+V0269,2026-11-04,Miercoles,14:35,Pico (12-15),Normal,Contabilidad,57.0,5,11.0,4,76.0,6.0
+V0270,2026-11-04,Miercoles,18:14,Tarde (15-20),Normal,Electronica,64.0,1,3.0,0,26.0,8.0
+V0271,2026-11-05,Jueves,11:48,Manana (8-12),Normal,Civil,62.0,2,9.0,2,56.0,7.0
+V0272,2026-11-05,Jueves,13:10,Pico (12-15),Normal,Contabilidad,33.0,2,4.0,0,82.0,
+V0273,2026-11-05,Jueves,13:14,Pico (12-15),Normal,Sistemas,18.0,3,3.0,0,82.0,5.0
+V0274,2026-11-05,Jueves,13:34,Pico (12-15),Normal,Mecatronica,113.0,1,5.0,0,92.0,6.0
+V0275,2026-11-05,Jueves,15:33,Tarde (15-20),Normal,Contabilidad,91.0,0,2.0,0,62.0,6.0
+V0276,2026-11-06,Viernes,10:33,Manana (8-12),Normal,Sistemas,75.0,1,8.0,0,35.0,9.0
+V0277,2026-11-06,Viernes,11:24,Manana (8-12),Normal,Contabilidad,61.0,1,6.0,0,43.0,8.0
+V0278,2026-11-06,Viernes,12:47,Pico (12-15),Normal,Electronica,22.0,2,2.0,0,68.0,
+V0279,2026-11-06,Viernes,13:15,Pico (12-15),Normal,Sistemas,12.0,3,0.0,0,68.0,6.0
+V0280,2026-11-06,Viernes,13:32,Pico (12-15),Normal,Civil,63.0,0,54.0,0,62.0,
+V0281,2026-11-06,Viernes,13:36,Pico (12-15),Normal,Electronica,15.0,3,3.0,0,72.0,5.0
+V0282,2026-11-06,Viernes,19:13,Tarde (15-20),Normal,Sistemas,43.0,0,,1,24.0,8.0
+V0283,2026-11-09,Lunes,12:40,Pico (12-15),Normal,Contabilidad,39.0,0,30.0,1,51.0,7.0
+V0284,2026-11-09,Lunes,12:45,Pico (12-15),Normal,Sistemas,52.0,0,35.0,0,50.0,
+V0285,2026-11-09,Lunes,13:47,Pico (12-15),Normal,Contabilidad,10.0,1,1.0,0,58.0,6.0
+V0286,2026-11-10,Martes,08:14,Manana (8-12),Normal,Civil,84.0,1,7.0,0,32.0,
+V0287,2026-11-10,Martes,08:58,Manana (8-12),Normal,Industrial,23.0,3,3.0,1,26.0,8.0
+V0288,2026-11-10,Martes,17:20,Tarde (15-20),Normal,Industrial,77.0,0,1.0,0,36.0,9.0
+V0289,2026-11-11,Miercoles,12:39,Pico (12-15),Normal,Contabilidad,79.0,2,24.0,4,79.0,6.0
+V0290,2026-11-11,Miercoles,13:04,Pico (12-15),Normal,Sistemas,84.0,0,9.0,0,70.0,8.0
+V0291,2026-11-11,Miercoles,13:34,Pico (12-15),Normal,Electronica,23.0,2,0.0,1,75.0,6.0
+V0292,2026-11-11,Miercoles,15:17,Tarde (15-20),Normal,Sistemas,49.0,0,,1,65.0,6.0
+V0293,2026-11-11,Miercoles,17:12,Tarde (15-20),Normal,Contabilidad,66.0,0,8.0,0,32.0,8.0
+V0294,2026-11-11,Miercoles,17:24,Tarde (15-20),Normal,Sistemas,73.0,0,61.0,1,38.0,9.0
+V0295,2026-11-11,Miercoles,17:54,Tarde (15-20),Normal,Electronica,26.0,1,2.0,0,33.0,8.0
+V0296,2026-11-11,Miercoles,18:07,Tarde (15-20),Normal,Industrial,26.0,1,2.0,0,24.0,7.0
+V0297,2026-11-12,Jueves,11:16,Manana (8-12),Normal,Sistemas,86.0,0,2.0,0,57.0,7.0
+V0298,2026-11-12,Jueves,12:49,Pico (12-15),Normal,Sistemas,63.0,0,42.0,1,79.0,7.0
+V0299,2026-11-12,Jueves,13:27,Pico (12-15),Normal,Industrial,39.0,4,28.0,2,79.0,7.0
+V0300,2026-11-13,Viernes,08:31,Manana (8-12),Normal,Industrial,55.0,0,43.0,1,27.0,
+V0301,2026-11-13,Viernes,16:08,Tarde (15-20),Normal,Contabilidad,58.0,0,36.0,0,39.0,7.0
+V0302,2026-11-13,Viernes,16:29,Tarde (15-20),Normal,Electronica,17.0,1,1.0,1,34.0,8.0
+V0303,2026-11-16,Lunes,09:35,Manana (8-12),Examenes,Gestion Empresarial,76.0,4,26.0,3,32.0,7.0
+V0304,2026-11-16,Lunes,12:13,Pico (12-15),Examenes,Sistemas,64.0,0,48.0,0,66.0,
+V0305,2026-11-16,Lunes,13:36,Pico (12-15),Examenes,Mecatronica,96.0,0,8.0,0,84.0,6.0
+V0306,2026-11-16,Lunes,15:22,Tarde (15-20),Examenes,Electronica,83.0,0,12.0,0,54.0,7.0
+V0307,2026-11-16,Lunes,16:04,Tarde (15-20),Examenes,Sistemas,360.0,1,4.0,0,25.0,9.0
+V0308,2026-11-17,Martes,10:20,Manana (8-12),Examenes,Sistemas,15.0,3,0.0,1,56.0,7.0
+V0309,2026-11-17,Martes,11:26,Manana (8-12),Examenes,Industrial,113.0,0,0.0,0,77.0,6.0
+V0310,2026-11-17,Martes,12:30,Pico (12-15),Examenes,Electronica,88.0,0,9.0,0,100.0,5.0
+V0311,2026-11-17,Martes,13:01,Pico (12-15),Examenes,Sistemas,71.0,1,1.0,0,100.0,4.0
+V0312,2026-11-17,Martes,13:39,Pico (12-15),Examenes,Mecatronica,101.0,0,5.0,0,100.0,6.0
+V0313,2026-11-17,Martes,13:55,Pico (12-15),Examenes,Sistemas,42.0,3,13.0,3,100.0,4.0
+V0314,2026-11-17,Martes,15:46,Tarde (15-20),Examenes,Sistemas,74.0,1,6.0,0,69.0,6.0
+V0315,2026-11-18,Miercoles,10:09,Manana (8-12),Examenes,Gestion Empresarial,135.0,1,2.0,0,51.0,7.0
+V0316,2026-11-18,Miercoles,10:23,Manana (8-12),Examenes,Electronica,135.0,0,10.0,0,49.0,7.0
+V0317,2026-11-18,Miercoles,10:43,Manana (8-12),Examenes,Contabilidad,480.0,3,3.0,0,60.0,7.0
+V0318,2026-11-18,Miercoles,13:05,Pico (12-15),Examenes,Electronica,119.0,0,,0,100.0,4.0
+V0319,2026-11-18,Miercoles,13:05,Pico (12-15),Examenes,Mecatronica,84.0,0,7.0,0,100.0,5.0
+V0320,2026-11-18,Miercoles,13:13,Pico (12-15),Examenes,Industrial,36.0,0,,0,100.0,4.0
+V0321,2026-11-18,Miercoles,14:32,Pico (12-15),Examenes,Contabilidad,63.0,0,47.0,1,100.0,4.0
+V0322,2026-11-18,Miercoles,16:05,Tarde (15-20),Examenes,Contabilidad,43.0,0,31.0,1,64.0,6.0
+V0323,2026-11-18,Miercoles,16:18,Tarde (15-20),Examenes,Electronica,29.0,3,,0,56.0,7.0
+V0324,2026-11-19,Jueves,08:55,Manana (8-12),Examenes,Electronica,24.0,3,,0,39.0,
+V0325,2026-11-19,Jueves,10:49,Manana (8-12),Examenes,Gestion Empresarial,46.0,1,6.0,0,70.0,8.0
+V0326,2026-11-19,Jueves,11:03,Manana (8-12),Examenes,Electronica,56.0,0,37.0,0,69.0,7.0
+V0327,2026-11-19,Jueves,11:27,Manana (8-12),Examenes,Sistemas,84.0,0,9.0,0,83.0,6.0
+V0328,2026-11-19,Jueves,11:30,Manana (8-12),Examenes,Gestion Empresarial,135.0,1,4.0,0,84.0,7.0
+V0329,2026-11-19,Jueves,12:15,Pico (12-15),Examenes,Industrial,135.0,1,6.0,0,97.0,5.0
+V0330,2026-11-19,Jueves,14:19,Pico (12-15),Examenes,Mecatronica,86.0,1,6.0,0,100.0,4.0
+V0331,2026-11-19,Jueves,14:29,Pico (12-15),Examenes,Industrial,66.0,3,14.0,3,100.0,5.0
+V0332,2026-11-19,Jueves,14:33,Pico (12-15),Examenes,Sistemas,53.0,0,43.0,0,100.0,5.0
+V0333,2026-11-19,Jueves,16:09,Tarde (15-20),Examenes,Mecatronica,94.0,3,15.0,2,56.0,5.0
+V0334,2026-11-19,Jueves,16:22,Tarde (15-20),Examenes,Sistemas,92.0,0,9.0,0,60.0,
+V0335,2026-11-19,Jueves,18:21,Tarde (15-20),Examenes,Sistemas,25.0,2,3.0,1,35.0,8.0
+V0336,2026-11-19,Jueves,19:47,Tarde (15-20),Examenes,Electronica,113.0,0,9.0,0,34.0,
+V0337,2026-11-20,Viernes,09:08,Manana (8-12),Examenes,Electronica,135.0,1,9.0,0,35.0,9.0
+V0338,2026-11-20,Viernes,09:24,Manana (8-12),Examenes,Industrial,15.0,1,1.0,0,44.0,6.0
+V0339,2026-11-20,Viernes,10:10,Manana (8-12),Examenes,Industrial,55.0,0,9.0,0,52.0,7.0
+V0340,2026-11-20,Viernes,11:04,Manana (8-12),Examenes,Electronica,109.0,0,6.0,0,67.0,7.0
+V0341,2026-11-20,Viernes,11:37,Manana (8-12),Examenes,Gestion Empresarial,81.0,0,49.0,0,85.0,6.0
+V0342,2026-11-20,Viernes,12:00,Pico (12-15),Examenes,Contabilidad,86.0,0,5.0,0,81.0,6.0
+V0343,2026-11-20,Viernes,12:16,Pico (12-15),Examenes,Sistemas,24.0,1,4.0,0,83.0,5.0
+V0344,2026-11-20,Viernes,13:04,Pico (12-15),Examenes,Sistemas,119.0,1,4.0,0,100.0,
+V0345,2026-11-20,Viernes,13:13,Pico (12-15),Examenes,Mecatronica,114.0,5,14.0,2,99.0,
+V0346,2026-11-20,Viernes,13:24,Pico (12-15),Examenes,Contabilidad,103.0,0,1.0,0,100.0,
+V0347,2026-11-20,Viernes,14:22,Pico (12-15),Examenes,Gestion Empresarial,97.0,0,2.0,0,98.0,4.0
+V0348,2026-11-20,Viernes,15:13,Tarde (15-20),Examenes,Civil,70.0,0,47.0,0,76.0,7.0
+V0349,2026-11-20,Viernes,15:22,Tarde (15-20),Examenes,Contabilidad,89.0,0,6.0,0,72.0,
+V0350,2026-11-20,Viernes,15:25,Tarde (15-20),Examenes,Contabilidad,33.0,0,22.0,0,75.0,5.0
+V0351,2026-11-23,Lunes,10:02,Manana (8-12),Examenes,Sistemas,25.0,1,1.0,0,29.0,
+V0352,2026-11-23,Lunes,10:14,Manana (8-12),Examenes,Civil,68.0,5,24.0,3,34.0,8.0
+V0353,2026-11-23,Lunes,11:41,Manana (8-12),Examenes,Industrial,46.0,0,,1,50.0,5.0
+V0354,2026-11-23,Lunes,12:52,Pico (12-15),Examenes,Industrial,50.0,4,19.0,4,69.0,5.0
+V0355,2026-11-23,Lunes,13:47,Pico (12-15),Examenes,Industrial,101.0,0,10.0,0,75.0,7.0
+V0356,2026-11-23,Lunes,17:46,Tarde (15-20),Examenes,Industrial,20.0,3,4.0,1,32.0,
+V0357,2026-11-24,Martes,10:48,Manana (8-12),Examenes,Mecatronica,79.0,5,13.0,4,70.0,6.0
+V0358,2026-11-24,Martes,11:43,Manana (8-12),Examenes,Gestion Empresarial,42.0,4,23.0,2,75.0,5.0
+V0359,2026-11-24,Martes,12:26,Pico (12-15),Examenes,Sistemas,66.0,0,38.0,1,100.0,6.0
+V0360,2026-11-24,Martes,12:52,Pico (12-15),Examenes,Mecatronica,15.0,2,1.0,1,100.0,5.0
+V0361,2026-11-24,Martes,12:53,Pico (12-15),Examenes,Electronica,69.0,2,27.0,2,100.0,5.0
+V0362,2026-11-24,Martes,12:57,Pico (12-15),Examenes,Civil,60.0,0,49.0,1,100.0,7.0
+V0363,2026-11-24,Martes,13:18,Pico (12-15),Examenes,Gestion Empresarial,115.0,0,3.0,0,100.0,6.0
+V0364,2026-11-24,Martes,13:19,Pico (12-15),Examenes,Sistemas,74.0,0,0.0,0,100.0,6.0
+V0365,2026-11-24,Martes,13:32,Pico (12-15),Examenes,Sistemas,58.0,1,11.0,0,100.0,5.0
+V0366,2026-11-24,Martes,14:04,Pico (12-15),Examenes,Civil,60.0,5,15.0,2,100.0,5.0
+V0367,2026-11-24,Martes,14:06,Pico (12-15),Examenes,Gestion Empresarial,16.0,2,1.0,1,100.0,5.0
+V0368,2026-11-24,Martes,14:19,Pico (12-15),Examenes,Contabilidad,11.0,3,,1,100.0,4.0
+V0369,2026-11-24,Martes,14:48,Pico (12-15),Examenes,Gestion Empresarial,36.0,3,24.0,2,94.0,7.0
+V0370,2026-11-24,Martes,17:13,Tarde (15-20),Examenes,Gestion Empresarial,24.0,3,1.0,0,46.0,7.0
+V0371,2026-11-24,Martes,17:52,Tarde (15-20),Examenes,Contabilidad,21.0,2,0.0,1,47.0,
+V0372,2026-11-25,Miercoles,10:12,Manana (8-12),Examenes,Gestion Empresarial,24.0,2,0.0,0,52.0,8.0
+V0373,2026-11-25,Miercoles,11:42,Manana (8-12),Examenes,Sistemas,19.0,3,,0,85.0,6.0
+V0374,2026-11-25,Miercoles,11:49,Manana (8-12),Examenes,Industrial,56.0,0,31.0,0,85.0,6.0
+V0375,2026-11-25,Miercoles,12:46,Pico (12-15),Examenes,Contabilidad,113.0,0,9.0,0,100.0,3.0
+V0376,2026-11-25,Miercoles,13:25,Pico (12-15),Examenes,Gestion Empresarial,121.0,1,6.0,0,100.0,4.0
+V0377,2026-11-25,Miercoles,13:53,Pico (12-15),Examenes,Gestion Empresarial,18.0,3,2.0,1,100.0,5.0
+V0378,2026-11-25,Miercoles,13:55,Pico (12-15),Examenes,Sistemas,68.0,2,23.0,2,100.0,5.0
+V0379,2026-11-25,Miercoles,15:05,Tarde (15-20),Examenes,Civil,53.0,0,3.0,0,90.0,6.0
+V0380,2026-11-25,Miercoles,15:41,Tarde (15-20),Examenes,Electronica,89.0,0,2.0,0,70.0,5.0
+V0381,2026-11-25,Miercoles,16:11,Tarde (15-20),Examenes,Gestion Empresarial,135.0,1,5.0,0,65.0,8.0
+V0382,2026-11-25,Miercoles,17:45,Tarde (15-20),Examenes,Sistemas,71.0,5,22.0,2,54.0,6.0
+V0383,2026-11-25,Miercoles,17:49,Tarde (15-20),Examenes,Electronica,68.0,5,,2,54.0,7.0
+V0384,2026-11-26,Jueves,09:44,Manana (8-12),Examenes,Electronica,98.0,0,1.0,0,53.0,6.0
+V0385,2026-11-26,Jueves,10:07,Manana (8-12),Examenes,Electronica,80.0,0,7.0,0,62.0,6.0
+V0386,2026-11-26,Jueves,12:49,Pico (12-15),Examenes,Sistemas,64.0,0,39.0,0,100.0,4.0
+V0387,2026-11-26,Jueves,13:44,Pico (12-15),Examenes,Contabilidad,78.0,1,9.0,0,100.0,6.0
+V0388,2026-11-26,Jueves,13:52,Pico (12-15),Examenes,Sistemas,21.0,3,1.0,0,100.0,5.0
+V0389,2026-11-26,Jueves,16:52,Tarde (15-20),Examenes,Electronica,22.0,2,1.0,0,47.0,7.0
+V0390,2026-11-26,Jueves,17:01,Tarde (15-20),Examenes,Gestion Empresarial,73.0,0,0.0,0,42.0,7.0
+V0391,2026-11-26,Jueves,17:40,Tarde (15-20),Examenes,Gestion Empresarial,11.0,3,4.0,0,53.0,7.0
+V0392,2026-11-27,Viernes,11:27,Manana (8-12),Examenes,Industrial,77.0,0,,0,73.0,
+V0393,2026-11-27,Viernes,12:18,Pico (12-15),Examenes,Sistemas,57.0,4,13.0,3,93.0,5.0
+V0394,2026-11-27,Viernes,12:30,Pico (12-15),Examenes,Gestion Empresarial,53.0,1,12.0,0,95.0,4.0
+V0395,2026-11-27,Viernes,12:35,Pico (12-15),Examenes,Contabilidad,86.0,0,4.0,0,87.0,6.0
+V0396,2026-11-27,Viernes,12:37,Pico (12-15),Examenes,Sistemas,16.0,2,3.0,1,95.0,5.0
+V0397,2026-11-27,Viernes,13:25,Pico (12-15),Examenes,Gestion Empresarial,11.0,1,3.0,0,100.0,5.0
+V0398,2026-11-27,Viernes,14:00,Pico (12-15),Examenes,Mecatronica,122.0,0,1.0,0,100.0,4.0
+V0399,2026-11-27,Viernes,15:06,Tarde (15-20),Examenes,Sistemas,121.0,1,11.0,0,82.0,5.0
+V0400,2026-11-27,Viernes,19:42,Tarde (15-20),Examenes,Civil,16.0,2,0.0,0,37.0,8.0
